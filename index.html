@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IRON FITNESS | Transform Yourself</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header>
+        <div class="logo">IRON <span>FITNESS</span></div>
+
+        <nav id="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="menu-btn" id="menu-btn" aria-label="Toggle menu">☰</button>
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h4>WELCOME TO IRON FITNESS</h4>
+
+            <h1>BUILD YOUR<br>
+                <span>STRONGEST</span><br>
+                SELF.
+            </h1>
+
+            <p>
+                Transform your body, strengthen your mind
+                and become the best version of yourself.
+                Your fitness journey starts here.
+            </p>
+
+            <a href="#pricing" class="btn">JOIN US NOW →</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+
+    <section id="about" class="about">
+
+        <img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?w=900" alt="Gym training">
+
+        <div>
+            <h2>ABOUT <span>OUR GYM</span></h2>
+
+            <p>
+                IRON FITNESS is a modern fitness center
+                designed to help you achieve your fitness
+                goals. We provide quality equipment,
+                professional trainers and a motivating
+                environment.
+            </p>
+
+            <p>
+                Whether you are a beginner or experienced,
+                we are here to support your fitness journey.
+            </p>
+
+            <a href="#services" class="btn">EXPLORE MORE</a>
+        </div>
+
+    </section>
+
+    <!-- SERVICES -->
+
+    <section class="services" id="services">
+
+        <div class="section-title">
+            <h2>OUR <span>SERVICES</span></h2>
+            <p>Everything you need to reach your fitness goals.</p>
+        </div>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <div class="icon">🏋️</div>
+                <h3>Weight Training</h3>
+                <p>Build strength with structured resistance training.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon">🏃</div>
+                <h3>Cardio Training</h3>
+                <p>Improve endurance with a variety of cardio activities.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon">🧘</div>
+                <h3>Yoga & Fitness</h3>
+                <p>Improve flexibility, balance and relaxation.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon">💪</div>
+                <h3>Personal Training</h3>
+                <p>Get individual guidance from experienced trainers.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon">🥗</div>
+                <h3>Nutrition Guidance</h3>
+                <p>Learn healthy eating habits to support your goals.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon">🔥</div>
+                <h3>Fitness Programs</h3>
+                <p>Follow structured programs for your fitness journey.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PRICING -->
+
+    <section id="pricing">
+
+        <div class="section-title">
+            <h2>MEMBERSHIP <span>PLANS</span></h2>
+            <p>Choose a membership that works for you.</p>
+        </div>
+
+        <div class="pricing-container">
+
+            <div class="price-card">
+                <h3>BASIC</h3>
+                <div class="price">₹799</div>
+                <p>1 Month Membership</p>
+                <p>Gym Equipment Access</p>
+                <p>Locker Facility</p>
+                <a href="#contact" class="btn">JOIN NOW</a>
+            </div>
+
+            <div class="price-card featured">
+                <h3>STANDARD</h3>
+                <div class="price">₹1,999</div>
+                <p>3 Months Membership</p>
+                <p>Gym Equipment Access</p>
+                <p>Cardio Training</p>
+                <a href="#contact" class="btn">JOIN NOW</a>
+            </div>
+
+            <div class="price-card">
+                <h3>PREMIUM</h3>
+                <div class="price">₹5,999</div>
+                <p>12 Months Membership</p>
+                <p>All Gym Facilities</p>
+                <p>Personal Training Guidance</p>
+                <a href="#contact" class="btn">JOIN NOW</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+
+    <section class="contact" id="contact">
+
+        <div class="section-title">
+            <h2>CONTACT <span>US</span></h2>
+            <p>Ready to start your fitness journey?</p>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+
+            <input type="text"
+            placeholder="Your Name" required>
+
+            <input type="email"
+            placeholder="Your Email" required>
+
+            <input type="tel"
+            placeholder="Your Phone Number" required>
+
+            <textarea
+            placeholder="Your Message" required></textarea>
+
+            <button type="submit" class="btn">
+                SEND MESSAGE →
+            </button>
+
+            <p id="form-message"></p>
+<!--    whatsapp ke liye lagana pare ga -->
+            <!-- <input type="text" id="name" placeholder="Your Name" required>
+
+            <input type="email" id="email" placeholder="Your Email" required>
+
+            <input type="tel" id="phone" placeholder="Your Phone Number" required>
+
+            <textarea id="message" placeholder="Your Message" required></textarea>
+
+            <button type="submit" class="btn">
+                SEND MESSAGE →
+            </button>
+
+            <p id="form-message"></p>  -->
+
+        </form>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+        <p>© 2026 <span>IRON FITNESS</span>. All Rights Reserved.</p>
+        <p>Train Hard. Stay Strong. Keep Growing.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <!-- <script>
+        const menuBtn = document.getElementById("menu-btn");
+        const navbar = document.getElementById("navbar");
+
+        menuBtn.addEventListener("click", function () {
+            navbar.classList.toggle("active");
+        });
+
+        // Close menu after clicking a link
+
+        document.querySelectorAll("#navbar a").forEach(link => {
+            link.addEventListener("click", function () {
+                navbar.classList.remove("active");
+            });
+        });
+
+        // Frontend contact form demo
+
+        const form = document.getElementById("contact-form");
+        const message = document.getElementById("form-message");
+
+        form.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            message.textContent =
+                "Thank you! Your form was submitted in this demo.";
+
+            form.reset();
+        });
+
+        // whatsapp open direct
+
+
+        // let form = document.getElementById("contact-form");
+
+        // form.addEventListener("submit", function (e) {
+
+        //     e.preventDefault();
+
+        //     // Get form values
+        //     let name = document.getElementById("name").value;
+        //     let email = document.getElementById("email").value;
+        //     let phone = document.getElementById("phone").value;
+        //     let message = document.getElementById("message").value;
+
+        //     // Your WhatsApp number
+        //     let whatsappNumber = "919038318687";
+
+        //     // Create message
+        //     let whatsappMessage =
+        //         "Hello! New Contact Form Message\n\n" +
+        //         "Name: " + name + "\n" +
+        //         "Email: " + email + "\n" +
+        //         "Phone: " + phone + "\n" +
+        //         "Message: " + message;
+
+        //     // Encode message
+        //     let url = "https://wa.me/" + whatsappNumber +
+        //         "?text=" + encodeURIComponent(whatsappMessage);
+
+        //     // Open WhatsApp
+        //     window.open(url, "_blank");
+
+        // });
+
+
+    </script> -->
+
+</body>
+
+</html>
